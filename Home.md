@@ -6,7 +6,7 @@ Endpoint: POST /users/{userId}/clock-in
 Description: Allows users to record their bedtime and wake-up time.
 
 - Get all clocked-in times:
-Endpoint: GET /clock-in
+Endpoint: GET /users/{userId}/clock-in
 Description: Retrieves all clocked-in times of the user, ordered by created time.
 
 - Follow a user:
