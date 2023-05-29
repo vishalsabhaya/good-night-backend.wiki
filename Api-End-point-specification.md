@@ -2,21 +2,23 @@
 
 Here's an example of how you can structure the RESTful API
 - Clock In operation:
-Endpoint: POST /users/{userId}/clock-in
-Description: Allows users to record their bedtime and wake-up time.
+Endpoint: POST /users/{userId}/sleeps/clock-in
+Description: Allows users to record their bedtime.
+Retrieves all clocked-in times of the user, ordered by created time.
 
-- Get all clocked-in times:
-Endpoint: GET /users/{userId}/clock-in
-Description: Retrieves all clocked-in times of the user, ordered by created time.
+- Clock Out operation:
+Endpoint: POST /users/{userId}/sleeps/clock-out
+Description: Allows users to record their wake-up time.
+Retrieves all clocked-in times of the user, ordered by created time.
 
 - Follow a user:
-Endpoint: POST /users/{userId}/follow
+Endpoint: POST /users/{user_id}/follow/{following_id}
 Description: Allows a user to follow another user.
 
 - Unfollow a user:
-Endpoint: POST /users/{userId}/unfollow
+Endpoint: POST /users/{userId}/unfollow/{following_id}
 Description: Allows a user to unfollow a previously followed user.
 
 - Get sleep records of following users:
-Endpoint: GET /users/{userId}/sleep-records
+Endpoint: GET /users/{userId}/sleeps
 Description: Retrieves the sleep records of all users the specified user is following from the previous week. The records are sorted based on the duration of all friends' sleep length.
