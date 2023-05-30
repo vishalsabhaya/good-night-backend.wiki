@@ -12,11 +12,11 @@ Description: Allows users to record their wake-up time.
 Retrieves all clocked-in times of the user, ordered by created time.
 
 - Follow a user:
-Endpoint: POST /users/{user_id}/follow/{following_id}
+Endpoint: POST /users/{user_id}/follow/{follower_user_id}
 Description: Allows a user to follow another user.
 
 - Unfollow a user:
-Endpoint: POST /users/{userId}/unfollow/{following_id}
+Endpoint: DELETE /users/{userId}/unfollow/{follower_user_id}
 Description: Allows a user to unfollow a previously followed user.
 
 - Get sleep records of following users:
