@@ -33,7 +33,7 @@
 | ----------------- | ---------- | ----------- | ----------- | ------------- | --------------------- |
 | id                | Integer    |      ○      |             |               |                       |
 | user_id           | Integer    |             |      ○      |               | references user(id)   |
-| follower_user_id  | Integer    |             |      ○      |               | references user(id)   |
+| following_user_id | Integer    |             |      ○      |               | references user(id)   |
 | created_at        | Time Stamp |             |             |               |                       |
 | updated_at        | Time Stamp |             |             |               |                       |
 
