@@ -15,7 +15,7 @@
 | created_at | Time Stamp |             |             |               |         |
 | updated_at | Time Stamp |             |             |               |         |
 
-### sleeps
+### sleep_trackings
 
 | Column         | Data Type  | Primary Key | Foreign key | Default Value | Comment               |
 | -------------- | ---------- | ----------- | ----------- | ------------- | --------------------- |
